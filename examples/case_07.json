@@ -1,0 +1,38 @@
+{
+  "facts": [
+    "the canyon trusts toward a blue seed the bell.",
+    "the canyon carries toward a shadow the bell.",
+    "the canyon carries around a quiet bell the bell.",
+    "the canyon eats around a blue seed the bell.",
+    "the canyon carries beside a silent echo the bell.",
+    "the canyon eats beneath a hidden road the bell.",
+    "the canyon visits beyond a quiet bell the bell.",
+    "the canyon carries beneath a blue seed the rainbow.",
+    "the rainbow counts the echoes of the teacup.",
+    "the teacup visits toward a shadow the comet.",
+    "the teacup eats near a shadow the comet.",
+    "the comet carries near a quiet bell the footprint.",
+    "the footprint carries with a quiet bell the beacon.",
+    "the footprint trusts near the beacon."
+  ],
+  "rules": [
+    "If the canyon carries beneath a blue seed the rainbow, then the canyon eats around a hidden road the bell.",
+    "If the canyon eats around a hidden road the bell and the rainbow counts the echoes of the teacup and the teacup visits toward a shadow the comet, then the canyon returns a sound through the bell.",
+    "If the canyon returns a sound through the bell and the teacup eats near a shadow the comet, then the canyon visits beyond a little horizon the bell.",
+    "If the canyon visits beyond a little horizon the bell and the comet carries near a quiet bell the footprint and the footprint carries with a quiet bell the beacon, then the canyon eats with a silent echo the bell.",
+    "If the canyon eats with a silent echo the bell and the footprint trusts near the beacon, then the canyon eats with a quiet bell the bell.",
+    "If the canyon eats with a quiet bell the bell, then the canyon visits beyond a hidden road the bell.",
+    "If the canyon visits beyond a quiet bell the bell, then the canyon eats beyond a silent echo the bell.",
+    "If the canyon visits beside a small moon the moon, then the canyon carries toward a small moon the bell.",
+    "If the canyon carries toward a small moon the bell and the moon guards a door for the valley, then the canyon eats toward a glass feather the bell.",
+    "If the canyon eats toward a glass feather the bell and the valley trusts beyond the window and the window eats toward a folded map the root and the root visits after sunset the island, then the canyon carries beyond a hidden road the bell.",
+    "If the canyon carries beyond a hidden road the bell and the window visits near a glass feather the root and the root carries near a hidden road the island, then the canyon visits with a second sky the bell.",
+    "If the canyon visits with a second sky the bell and the root eats around a small moon the island, then the canyon eats with a sleeping star the bell.",
+    "If the canyon eats with a sleeping star the bell and the island carries around a hidden road the path and the path visits near a small moon the thunder, then the canyon carries toward a round stone the bell.",
+    "If the canyon carries toward a round stone the bell, then the canyon does not visit beyond a hidden road the bell.",
+    "If the canyon eats toward a pocket of noon the bell, then the canyon eats beside a small moon the bell."
+  ],
+  "query": "the canyon does not visit beyond a hidden road the bell.",
+  "label": "contradicted",
+  "peer_label": "entailed"
+}

@@ -1,0 +1,40 @@
+{
+  "facts": [
+    "the thistle walks around the sheep.",
+    "the thistle eats beyond a little horizon the sheep.",
+    "the thistle carries the sheep.",
+    "the thistle eats beyond a blue seed the sheep.",
+    "the thistle eats beneath a sleeping star the sheep.",
+    "the thistle carries with a little horizon the sheep.",
+    "the thistle opens a cloud for the sheep.",
+    "the thistle carries around a winter sound the owl.",
+    "the owl eats beside a quiet bell the island.",
+    "the island trusts across the cloud.",
+    "the cloud eats near a hidden road the path.",
+    "the path carries with a folded map the rain.",
+    "the cloud eats around a second sky the path.",
+    "the path eats with a hidden road the rain.",
+    "the rain carries toward a paper river the fish.",
+    "the path eats beyond a pocket of noon the rain."
+  ],
+  "rules": [
+    "If the thistle carries around a winter sound the owl, then the thistle visits across the sheep.",
+    "If the thistle visits across the sheep and the owl eats beside a quiet bell the island, then the thistle eats beside a hidden road the sheep.",
+    "If the thistle eats beside a hidden road the sheep and the island trusts across the cloud and the cloud eats near a hidden road the path and the path carries with a folded map the rain, then the thistle eats beside a sleeping star the sheep.",
+    "If the thistle eats beside a sleeping star the sheep and the cloud eats around a second sky the path and the path eats with a hidden road the rain and the rain carries toward a paper river the fish, then the thistle visits with a borrowed name the sheep.",
+    "If the thistle visits with a borrowed name the sheep and the path eats beyond a pocket of noon the rain, then the thistle carries around a hidden road the sheep.",
+    "If the thistle carries around a hidden road the sheep, then the thistle eats toward a quiet bell the sheep.",
+    "If the thistle opens a cloud for the sheep, then the thistle sees yesterday through the sheep.",
+    "If the thistle visits near a small moon the map, then the thistle carries toward a small moon the sheep.",
+    "If the thistle carries toward a small moon the sheep and the map visits near a blue seed the feather, then the thistle visits near the sheep.",
+    "If the thistle visits near the sheep and the feather eats beneath a paper river the stone and the stone hides a cloud inside the root and the root borrows a question from the rainbow, then the thistle sees the sheep.",
+    "If the thistle sees the sheep and the stone visits toward a silent echo the root, then the thistle carries beyond a shadow the sheep.",
+    "If the thistle carries beyond a shadow the sheep and the root eats near a shadow the rainbow, then the thistle visits around a glass feather the sheep.",
+    "If the thistle visits around a glass feather the sheep and the rainbow visits beside a silent echo the thunder and the thunder eats around a blue seed the coral and the coral draws a circle around the teacup, then the thistle follows a sound toward the sheep.",
+    "If the thistle follows a sound toward the sheep, then the thistle does not eat toward a quiet bell the sheep.",
+    "If the thistle eats beside a glass feather the sheep, then the thistle draws a path toward the sheep."
+  ],
+  "query": "the thistle does not eat toward a quiet bell the sheep.",
+  "label": "contradicted",
+  "peer_label": "entailed"
+}

@@ -1,0 +1,40 @@
+{
+  "facts": [
+    "the stairway carries with a sleeping star the compass.",
+    "the stairway eats beside a folded map the compass.",
+    "the stairway eats with a little horizon the compass.",
+    "the stairway eats beside a little horizon the compass.",
+    "the stairway visits beside a quiet bell the compass.",
+    "the stairway trusts with a shadow the compass.",
+    "the stairway carries near a round stone the compass.",
+    "the stairway visits beside a sleeping star the lantern.",
+    "the lantern eats around a blue seed the wolf.",
+    "the wolf visits near a paper river the valley.",
+    "the valley carries near the root.",
+    "the root carries beneath a silent echo the river.",
+    "the valley carries around a pocket of noon the root.",
+    "the root carries around a winter sound the river.",
+    "the river visits beneath a winter sound the rainbow.",
+    "the river visits beneath a shadow the rainbow."
+  ],
+  "rules": [
+    "If the stairway visits beside a sleeping star the lantern, then the stairway eats beside a sleeping star the compass.",
+    "If the stairway eats beside a sleeping star the compass and the lantern eats around a blue seed the wolf, then the stairway visits beyond a round stone the compass.",
+    "If the stairway visits beyond a round stone the compass and the wolf visits near a paper river the valley and the valley carries near the root and the root carries beneath a silent echo the river, then the stairway carries beyond a paper river the compass.",
+    "If the stairway carries beyond a paper river the compass and the valley carries around a pocket of noon the root, then the stairway carries a question to the compass.",
+    "If the stairway carries a question to the compass and the root carries around a winter sound the river and the river visits beneath a winter sound the rainbow, then the stairway remembers a color from the compass.",
+    "If the stairway remembers a color from the compass and the river visits beneath a shadow the rainbow, then the stairway trusts toward a small moon the compass.",
+    "If the stairway trusts toward a small moon the compass, then the stairway visits beyond a paper river the compass.",
+    "If the stairway carries near a round stone the compass, then the stairway visits beneath a little horizon the compass.",
+    "If the stairway trusts around a second sky the orchard, then the stairway carries around a blue seed the compass.",
+    "If the stairway carries around a blue seed the compass and the orchard carries toward a little horizon the thunder and the thunder carries beside a hidden road the rain and the rain carries beneath a small moon the star, then the stairway eats near a small moon the compass.",
+    "If the stairway eats near a small moon the compass and the thunder visits near a quiet bell the rain, then the stairway visits across the compass.",
+    "If the stairway visits across the compass and the rain follows the star, then the stairway carries beyond a hidden road the compass.",
+    "If the stairway carries beyond a hidden road the compass and the star visits with a borrowed name the sheep and the sheep follows a river beyond the ladder and the ladder eats beyond a pocket of noon the horizon, then the stairway counts the echoes of the compass.",
+    "If the stairway counts the echoes of the compass, then the stairway does not visit beyond a paper river the compass.",
+    "If the stairway remembers a path across the compass, then the stairway folds a river for the compass."
+  ],
+  "query": "the stairway does not visit beyond a paper river the compass.",
+  "label": "contradicted",
+  "peer_label": "entailed"
+}
